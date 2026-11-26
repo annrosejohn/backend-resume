@@ -5,7 +5,7 @@ const middleware = jsonServer.defaults()
 const port = 3001
 server.use(middleware)
 server.use(router)
-server.listen(port,()=>{
-    console.log('JSON server listening on port 3000');
+server.listen(port, '0.0.0.0',()=>{
+    console.log(`JSON server listening on port  ${port}`);
     
 })
